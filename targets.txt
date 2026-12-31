@@ -1,0 +1,4 @@
+# Sample email targets for batch validation
+user@example.com
+test@mailinator.com
+invalid-email
